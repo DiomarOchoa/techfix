@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="sobre-nosotros">
+    <h1>Sobre Nosotros</h1>
+    <p>En <strong>TechFix</strong> somos un equipo apasionado por la tecnología, comprometidos con ofrecer soluciones rápidas, eficientes y garantizadas para todos tus dispositivos electrónicos.</p>
+
+    <div class="nosotros-grid">
+        <div class="texto">
+            <h3>Nuestra Misión</h3>
+            <p>Brindar servicios tecnológicos de reparación y mantenimiento con calidad, transparencia y confianza, ayudando a las personas a reconectarse con lo que más importa: su tecnología.</p>
+
+            <h3>Visión</h3>
+            <p>Convertirnos en un referente de innovación y excelencia en servicios técnicos, ofreciendo siempre una atención personalizada y humana.</p>
+        </div>
+
+        <div class="imagen">
+            <img src="{{ url_for('static', filename='img/equipo.jpg') }}" alt="Equipo TechFix">
+        </div>
+    </div>
+
+    <div class="valores">
+        <h3>Nuestros Valores</h3>
+        <ul>
+            <li>🔧 Profesionalismo</li>
+            <li>🤝 Confianza</li>
+            <li>💡 Innovación</li>
+            <li>⚡ Eficiencia</li>
+        </ul>
+    </div>
+</section>
+{% endblock %}

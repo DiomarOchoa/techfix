@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="contacto">
+    <h1>Contáctanos</h1>
+
+    <div class="contacto-contenedor">
+        <!-- LOGO AL LADO -->
+        <div class="contacto-logo">
+            <img src="{{ url_for('static', filename='img/logo.png') }}" alt="TechFix Logo">
+        </div>
+
+        <!-- FORMULARIO -->
+        <form action="#" method="post" class="contacto-form">
+            <input type="text" name="nombre" placeholder="Nombre" required>
+            <input type="email" name="email" placeholder="Correo electrónico" required>
+            <input type="tel" name="telefono" placeholder="Teléfono" required>
+            <textarea name="mensaje" rows="4" placeholder="Mensaje" required></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+    </div>
+
+    <!-- INFO CONTACTO ABAJO -->
+    <div class="info-contacto">
+        <p>@techfix_col &nbsp; 📞 +57 312 6298250 &nbsp; 📧 techfix@gmail.com &nbsp; 📍 Calle 34b cra 11a</p>
+        <p>En TechFix, conectamos tecnología con confianza</p>
+    </div>
+</section>
+{% endblock %}

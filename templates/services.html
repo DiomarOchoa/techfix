@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="servicios">
+    <h1>Nuestros servicios de reparación</h1>
+    <p>Cuidamos tus dispositivos como si fueran nuestros!</p>
+
+    <div class="grid">
+        <div>
+            <h3>Reparación de celulares</h3>
+            <img src="{{ url_for('static', filename='img/celulares.jpg') }}" alt="Reparación de celulares">
+        </div>
+        <div>
+            <h3>Diagnóstico profesional</h3>
+            <img src="{{ url_for('static', filename='img/diagnostico.jpg') }}" alt="Diagnóstico profesional">
+        </div>
+
+        <!-- LOGO CENTRADO ENTRE LAS FILAS -->
+        <div class="logo-central" style="grid-column: 1 / -1; text-align: center;">
+            <img src="{{ url_for('static', filename='img/logo.png') }}" alt="TechFix Logo" style="width: 120px; max-width: 30vw; margin: 20px 0;">
+        </div>
+
+        <div>
+            <h3>Reparación de laptops</h3>
+            <img src="{{ url_for('static', filename='img/laptops.jpg') }}" alt="Reparación de laptops">
+        </div>
+        <div>
+            <h3>Mantenimiento preventivo</h3>
+            <img src="{{ url_for('static', filename='img/mantenimiento.jpg') }}" alt="Mantenimiento preventivo">
+        </div>
+        <div>
+            <h3>Accesorios para celulares</h3>
+            <img src="{{ url_for('static', filename='img/accesorios_cel.jpg') }}" alt="Accesorios para celulares">
+        </div>
+        <div>
+            <h3>Garantía y calidad</h3>
+            <img src="{{ url_for('static', filename='img/garantia.jpg') }}" alt="Garantía y calidad">
+        </div>
+        <div>
+            <h3>Accesorios para laptops</h3>
+            <img src="{{ url_for('static', filename='img/accesorios_laptop.jpg') }}" alt="Accesorios para laptops">
+        </div>
+        <div>
+            <h3>Promociones</h3>
+            <img src="{{ url_for('static', filename='img/promociones.jpg') }}" alt="Promociones">
+        </div>
+    </div>
+</section>
+{% endblock %}

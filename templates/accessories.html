@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block content %}
+<section class="accesorios">
+    <h1>Accesorios para todo tipo de dispositivos</h1>
+    <p>Complementa tu equipo con productos de alta calidad</p>
+    <div class="grid">
+        <div><img src="{{ url_for('static', filename='img/frame1.png') }}"><p>Accesorios para celulares</p></div>
+        <div><img src="{{ url_for('static', filename='img/frame2.png') }}"><p>Garantía y calidad</p></div>
+        <div><img src="{{ url_for('static', filename='img/frame3.png') }}"><p>Accesorios para laptops</p></div>
+        <div><img src="{{ url_for('static', filename='img/frame4.png') }}"><p>Promociones</p></div>
+    </div>
+    
+</section>
+{% endblock %}
